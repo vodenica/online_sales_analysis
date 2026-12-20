@@ -1,0 +1,10 @@
+config.json
+
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+screenshots/
+screen-*.png
+snimak-ekrana*
