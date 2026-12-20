@@ -9,8 +9,8 @@ def main():
     manager = ProductManager()
 
     manager.add_product(Product("Laptop Pro", 130000, 3))
-    manager.add_product(Product("Miš bez žice", 3000, 10))
-    manager.add_product(Product("Tastatura mehanička", 6000, 8))
+    manager.add_product(Product("Miš - Bluetooth", 3000, 10))
+    manager.add_product(Product("Tastatura - Bluetooth", 6000, 8))
 
     cart = Cart()
     random_products = random.sample(manager.products, min(3, len(manager.products)))

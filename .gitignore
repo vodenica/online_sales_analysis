@@ -8,3 +8,5 @@ screenshots/
 *.bmp
 
 snimak-ekrana*
+
+__pycache__/
