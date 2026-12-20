@@ -5,14 +5,9 @@ from product import Product
 def main():
     manager = ProductManager()
 
-    manager.add_product(Product("Laptop", 120000, 5))
-    manager.add_product(Product("Miš", 2500, 20))
-    manager.add_product(Product("Tastatura", 4500, 15))
-
-    print("Dostupni proizvodi:")
-    manager.display_products()
-
-    print(f"\nUkupna vrednost inventara: {manager.total_value()} RSD")
+    manager.add_product(Product("Laptop Pro", 130000, 3))
+    manager.add_product(Product("Miš bez žice", 3000, 10))
+    manager.add_product(Product("Tastatura mehanička", 6000, 8))
 
 
 if __name__ == "__main__":
