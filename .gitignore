@@ -5,6 +5,7 @@ config.json
 *.jpeg
 *.bmp
 
+screenshots
 screenshots/
 screen-*.png
 snimak-ekrana*
